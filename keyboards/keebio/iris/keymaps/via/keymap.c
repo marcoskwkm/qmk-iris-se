@@ -31,14 +31,14 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         _______,        _______,        _______,        KC_UP,          _______,        _______,                          _______,        _______,        _______,        KC_LBRC,        KC_RBRC,        KC_F12,
         LALT(KC_BSPC),  _______,        KC_LEFT,        KC_DOWN,        KC_RGHT,        _______,                          _______,        _______,        _______,        KC_LPRN,        KC_RPRN,        _______,
         _______,        _______,        _______,        _______,        _______,        _______,        KC_LPRN,          KC_RPRN,        _______,        _______,        _______,        KC_MINS,        KC_EQL,         _______,
-                                                        _______,        _______,        _______,          MO(_ADJUST),    _______,        _______
+                                                        _______,        _______,        _______,          _______,        MO(_ADJUST),    _______
     ),
     [_RAISE] = LAYOUT(
         _______,        _______,        _______,        _______,        _______,        QK_BOOT,                          KC_MPLY,        _______,        _______,        _______,        _______,        _______,
         _______,        _______,        _______,        RM_HUEU,        RM_NEXT,        RM_VALU,                          KC_VOLU,        _______,        _______,        _______,        _______,        _______,
         _______,        _______,        _______,        RM_HUED,        RM_PREV,        RM_VALD,                          KC_VOLD,        _______,        _______,        _______,        _______,        _______,
         _______,        _______,        _______,        _______,        _______,        _______,        KC_LPRN,          _______,        KC_MUTE,        _______,        _______,        _______,        _______,        _______,
-                                                        _______,        _______,        MO(_ADJUST),      UG_TOGG,        _______,        _______
+                                                        _______,        MO(_ADJUST),    _______,          UG_TOGG,        _______,        _______
     ),
     // Symbols, same positions as layer 3 on the Moonlander (Oryx).
     // MC_0..MC_2 are VIA macros (edit in VIA's Macros tab): M0 ":fire:", M1 ":fearful:", M2 ":mute:".
